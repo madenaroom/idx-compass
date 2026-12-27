@@ -1,0 +1,8 @@
+{
+  "name": "IDX Compass",
+  "description": "Free, bilingual Indonesia Stock Exchange (IDX) trading companion and beginner tutor with live charts, Lot & fee calculator, public fundamentals, 3 neutral AI trading brains, and local Ollama support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
